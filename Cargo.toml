@@ -2,6 +2,7 @@
 name = "demo-rust-lettre-sync"
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.99"
 
 [dependencies]
 lettre = "0.11"
